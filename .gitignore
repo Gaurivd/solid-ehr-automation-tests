@@ -1,0 +1,26 @@
+.DS_Store
+node_modules/
+.env
+.auth/
+.vscode/
+.claude/worktrees/
+.claude/settings.local.json
+
+# Project-specific app code (add your project repos as submodules or separate dirs)
+Backend/
+Frontend/
+ehr-service/
+frontend-portal/
+master-service/
+patient-app/
+patient-portal/
+sync-repo/
+
+# Test artifacts
+playwright-report/
+test-results/
+
+# OS artifacts
+Thumbs.db
+*.swp
+*.swo

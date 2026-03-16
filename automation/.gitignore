@@ -1,0 +1,15 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+reports/
+.env
+explorer/screenshots/*.png
+.auth/
+outputs/
+.claude
+.env
+node_modules
+playwright-report
+test-results
+recordings

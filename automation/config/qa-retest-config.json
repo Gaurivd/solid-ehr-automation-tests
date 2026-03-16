@@ -1,0 +1,11 @@
+{
+  "JIRA_PROJECT_KEY": "",
+  "QA_ENV_URL": "",
+  "QA_USERNAME": "",
+  "QA_PASSWORD": "",
+  "FE_REPO_BRANCH": "main",
+  "BE_REPO_BRANCH": "main",
+  "GOOGLE_CHAT_WEBHOOK_URL": "",
+  "FE_REPO_URL": "",
+  "BE_REPO_URL": ""
+}
